@@ -251,9 +251,7 @@ from others are not expected.
 
 - **GitHub:** [@voltek](https://github.com/voltek)
 - **LinkedIn:** [alan-hernandez-voltek](https://www.linkedin.com/in/alan-hernandez-voltek/)
-<!-- Uncomment once the portfolio site is live; check whether it answers on the bare domain or on www.
 - **Portfolio:** [alanhernandez.dev](https://alanhernandez.dev/)
--->
 
 ## 📄 License
 
